@@ -23,6 +23,17 @@ The analysis was conducted using Excel for data cleaning, KPI development, and d
 - Visual Studio Code
 - GitHub
 
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- Dashboard Design
+- SQL Querying
+- Data Visualization
+- Business Insight Generation
+- GitHub Documentation
+
 ## Dataset
 
 The dataset contains 110,521 healthcare appointment records and includes patient demographics, appointment details, waiting times, SMS reminders, and attendance outcomes.
