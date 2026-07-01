@@ -6,6 +6,16 @@ This project analyzes healthcare appointment attendance patterns to identify fac
 
 The analysis was conducted using Excel for data cleaning, KPI development, and dashboard creation, and MySQL for analytical querying and business insights.
 
+## Dashboard Preview
+
+### Dashboard 1
+
+![Dashboard 1](Images/Dashboard_overview.png)
+
+### Dashboard 2
+
+![Dashboard 2](Images/Dashboard_Insights.png)
+
 ## Tools Used
 
 - Microsoft Excel
