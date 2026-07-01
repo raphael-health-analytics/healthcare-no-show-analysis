@@ -63,6 +63,18 @@ The dataset contains 110,521 healthcare appointment records and includes patient
 - Improve engagement strategies for younger patients
 - Further investigate factors influencing SMS reminder effectiveness
 
+## Project Assets
+
+- SQL Queries
+- Excel Dashboard
+- Dashboard Screenshots
+- Cleaned Dataset
+
+## Repository
+
+GitHub Repository:
+https://github.com/raphael-health-analytics/healthcare-no-show-analysis
+
 ## Project Structure
 
 ```text
